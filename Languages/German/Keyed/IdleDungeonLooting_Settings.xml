@@ -4,9 +4,9 @@
   <IDL_Update_Message>Idle Dungeon Looting wurde für diese Kolonie installiert oder aktualisiert.\n\nDieses Fenster zeigt nur die letzten wichtigen Ingame-Änderungen. Die vollständige Historie findest du im Steam-Changelog.</IDL_Update_Message>
   <IDL_Update_Subtitle>Neue Tiefen. Neue Schätze. Neue Gefahren.</IDL_Update_Subtitle>
   <IDL_Update_CurrentHeader>Aktuelles Update</IDL_Update_CurrentHeader>
-  <IDL_Update_CurrentText>Version 1.4.2 ergänzt die Verwaltung einzelner Gegenstände um einen eigenen Filter für Mod-Inhalte. Mod-Gegenstände lassen sich nun getrennt anzeigen, wodurch große Gegenstandslisten schneller und übersichtlicher verwaltet werden können.</IDL_Update_CurrentText>
+  <IDL_Update_CurrentText>Version 1.5 unterstützt RimWorld 1.7. Die Mod enthält nun einen eigenen Build für die neue Spielversion und bleibt weiterhin vollständig kompatibel mit RimWorld 1.5 und 1.6.</IDL_Update_CurrentText>
   <IDL_Update_PreviousHeader>Vorheriges Update</IDL_Update_PreviousHeader>
-  <IDL_Update_PreviousText>Version 1.4.1 gibt dem Dungeon-Eingang neue richtungsspezifische Grafiken. Kräftigere Konturen, vereinfachte Oberflächen und klarere Schattierungen sorgen dafür, dass sich das Bauwerk natürlicher in den Grafikstil von RimWorld einfügt.</IDL_Update_PreviousText>
+  <IDL_Update_PreviousText>Version 1.4.2 ergänzte die Verwaltung einzelner Gegenstände um einen eigenen Filter für Mod-Inhalte. Mod-Gegenstände lassen sich nun getrennt anzeigen, wodurch große Gegenstandslisten schneller und übersichtlicher verwaltet werden können.</IDL_Update_PreviousText>
   <IDL_Update_SteamHeader>Ältere Änderungen</IDL_Update_SteamHeader>
   <IDL_Update_SteamText>Weitere ältere Änderungen stehen im vollständigen Steam-Changelog.</IDL_Update_SteamText>
   <IDL_Update_OpenSteam>Steam-Changelog öffnen</IDL_Update_OpenSteam>
@@ -19,7 +19,7 @@
   <IDL_Update_DebugHeader>Entwicklerwerkzeuge</IDL_Update_DebugHeader>
   <IDL_Update_DebugText>Bei aktiviertem Entwicklermodus können Debug-Befehle jede Dungeon-Gefahr auslösen, einen normalen Gefahrenwurf durchführen, dessen Status anzeigen oder zurücksetzen, Beute erzeugen und dieses Update-Fenster erneut öffnen.</IDL_Update_DebugText>
   <IDL_Update_CompatibilityHeader>Kompatibilität</IDL_Update_CompatibilityHeader>
-  <IDL_Update_CompatibilityText>Vollständige Unterstützung für RimWorld 1.5 und 1.6, optionale Anomaly-Entities sowie übersetzte Einstellungen und Lore-Texte auf Englisch, Deutsch, Französisch und Spanisch.</IDL_Update_CompatibilityText>
+  <IDL_Update_CompatibilityText>Vollständige Unterstützung für RimWorld 1.5, 1.6 und 1.7, optionale Anomaly-Entities sowie übersetzte Einstellungen und Lore-Texte auf Englisch, Deutsch, Französisch und Spanisch.</IDL_Update_CompatibilityText>
   <IDL_Update_Continue>Fortfahren</IDL_Update_Continue>
   <IDL_Settings_Global>Global</IDL_Settings_Global>
   <IDL_Settings_Advanced>Erweitert</IDL_Settings_Advanced>

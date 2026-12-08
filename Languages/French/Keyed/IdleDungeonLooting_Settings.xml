@@ -4,9 +4,9 @@
   <IDL_Update_Message>Idle Dungeon Looting a été installé ou mis à jour pour cette colonie.\n\nCette fenêtre affiche uniquement les dernières modifications importantes en jeu. L'historique complet est disponible dans le changelog Steam.</IDL_Update_Message>
   <IDL_Update_Subtitle>De nouvelles profondeurs, richesses et menaces.</IDL_Update_Subtitle>
   <IDL_Update_CurrentHeader>Mise à jour actuelle</IDL_Update_CurrentHeader>
-  <IDL_Update_CurrentText>La version 1.4.2 ajoute un filtre dédié au contenu des mods dans le gestionnaire d'objets individuels. Les objets de mods peuvent désormais être affichés séparément, ce qui rend les longues listes plus rapides et plus faciles à gérer.</IDL_Update_CurrentText>
+  <IDL_Update_CurrentText>La version 1.5 ajoute la prise en charge de RimWorld 1.7. Le mod inclut désormais une version dédiée au nouveau jeu tout en restant entièrement compatible avec RimWorld 1.5 et 1.6.</IDL_Update_CurrentText>
   <IDL_Update_PreviousHeader>Mise à jour précédente</IDL_Update_PreviousHeader>
-  <IDL_Update_PreviousText>La version 1.4.1 ajoute de nouvelles images à l'entrée du donjon selon son orientation. Des contours plus marqués, des surfaces simplifiées et des ombres plus lisibles permettent à la structure de mieux s'intégrer au style visuel de RimWorld.</IDL_Update_PreviousText>
+  <IDL_Update_PreviousText>La version 1.4.2 a ajouté un filtre dédié au contenu des mods dans le gestionnaire d'objets individuels. Les objets de mods peuvent désormais être affichés séparément, ce qui rend les longues listes plus rapides et plus faciles à gérer.</IDL_Update_PreviousText>
   <IDL_Update_SteamHeader>Anciennes modifications</IDL_Update_SteamHeader>
   <IDL_Update_SteamText>Les anciennes modifications sont listées dans le changelog Steam complet.</IDL_Update_SteamText>
   <IDL_Update_OpenSteam>Ouvrir le changelog Steam</IDL_Update_OpenSteam>
@@ -19,7 +19,7 @@
   <IDL_Update_DebugHeader>Outils de développement</IDL_Update_DebugHeader>
   <IDL_Update_DebugText>Lorsque le mode développeur est activé, des actions de débogage permettent de déclencher chaque menace du donjon, d'effectuer un jet normal, d'afficher ou réinitialiser son état, de générer du butin et de rouvrir cette fenêtre.</IDL_Update_DebugText>
   <IDL_Update_CompatibilityHeader>Compatibilité</IDL_Update_CompatibilityHeader>
-  <IDL_Update_CompatibilityText>Prise en charge complète de RimWorld 1.5 et 1.6, entités d'Anomaly facultatives, ainsi que paramètres et textes narratifs traduits en anglais, allemand, français et espagnol.</IDL_Update_CompatibilityText>
+  <IDL_Update_CompatibilityText>Prise en charge complète de RimWorld 1.5, 1.6 et 1.7, entités d'Anomaly facultatives, ainsi que paramètres et textes narratifs traduits en anglais, allemand, français et espagnol.</IDL_Update_CompatibilityText>
   <IDL_Update_Continue>Continuer</IDL_Update_Continue>
   <IDL_Settings_Global>Global</IDL_Settings_Global>
   <IDL_Settings_Advanced>Avancé</IDL_Settings_Advanced>
