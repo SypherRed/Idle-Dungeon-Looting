@@ -4,9 +4,9 @@
   <IDL_Update_Message>Idle Dungeon Looting was installed or updated for this colony.\n\nThis window only shows the latest important in-game changes. The full history is available in the Steam changelog.</IDL_Update_Message>
   <IDL_Update_Subtitle>New depths. New rewards. New dangers.</IDL_Update_Subtitle>
   <IDL_Update_CurrentHeader>Current update</IDL_Update_CurrentHeader>
-  <IDL_Update_CurrentText>Version 1.4.2 adds a dedicated mod-content filter to the individual item manager. Modded items can now be shown separately, making large item lists quicker and easier to manage.</IDL_Update_CurrentText>
+  <IDL_Update_CurrentText>Version 1.5 adds support for RimWorld 1.7. The mod now ships a dedicated build for the new game version while remaining fully compatible with RimWorld 1.5 and 1.6.</IDL_Update_CurrentText>
   <IDL_Update_PreviousHeader>Previous update</IDL_Update_PreviousHeader>
-  <IDL_Update_PreviousText>Version 1.4.1 gave the dungeon entrance new direction-specific artwork. Stronger outlines, simplified surfaces, and clearer shading make the structure fit RimWorld's visual style more naturally.</IDL_Update_PreviousText>
+  <IDL_Update_PreviousText>Version 1.4.2 added a dedicated mod-content filter to the individual item manager. Modded items can now be shown separately, making large item lists quicker and easier to manage.</IDL_Update_PreviousText>
   <IDL_Update_SteamHeader>Older changes</IDL_Update_SteamHeader>
   <IDL_Update_SteamText>Older changes are listed in the full Steam changelog.</IDL_Update_SteamText>
   <IDL_Update_OpenSteam>Open Steam changelog</IDL_Update_OpenSteam>
@@ -19,7 +19,7 @@
   <IDL_Update_DebugHeader>Developer tools</IDL_Update_DebugHeader>
   <IDL_Update_DebugText>When developer mode is enabled, debug actions can trigger each dungeon threat, perform a normal threat roll, inspect or reset its state, generate loot, and reopen this update window.</IDL_Update_DebugText>
   <IDL_Update_CompatibilityHeader>Compatibility</IDL_Update_CompatibilityHeader>
-  <IDL_Update_CompatibilityText>Full support for RimWorld 1.5 and 1.6, optional Anomaly entities, and translated settings and lore in English, German, French, and Spanish.</IDL_Update_CompatibilityText>
+  <IDL_Update_CompatibilityText>Full support for RimWorld 1.5, 1.6, and 1.7, optional Anomaly entities, and translated settings and lore in English, German, French, and Spanish.</IDL_Update_CompatibilityText>
   <IDL_Update_Continue>Continue</IDL_Update_Continue>
   <IDL_Settings_Global>Global</IDL_Settings_Global>
   <IDL_Settings_Advanced>Advanced</IDL_Settings_Advanced>
